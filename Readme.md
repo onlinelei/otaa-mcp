@@ -1,5 +1,9 @@
 # OTAA MCP Server
 
+<p align="center">
+  <img src="./icon.png" width="128" alt="OTAA MCP Server" />
+</p>
+
 把 ESP32 / ESP8266 设备的 **OTA 固件升级、设备管理与远程命令下发**能力，以 MCP（Model Context Protocol）Server 的形式提供给 AI 助手与自动化平台。
 
 - 传输：Streamable HTTP（JSON-RPC 2.0 over HTTP POST）
